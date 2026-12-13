@@ -13,11 +13,9 @@ void text();
 void terminal();
 void lecteur();
 void comparateur();
-<<<<<<< HEAD
 
-=======
 void credit();
->>>>>>> 1bce445 (Initial commit - V1)
+
 // Functions defined in en.cpp
 void calculator();
 void discussion();
@@ -27,11 +25,7 @@ void createTextFile();
 void openTerminal();
 void readFile();
 void compareNumbers();
-<<<<<<< HEAD
-=======
 void crediten();
->>>>>>> 1bce445 (Initial commit - V1)
-
 int main()
 {
     int langue;
@@ -67,12 +61,9 @@ int main()
             cout << "6 - Lecteur de fichiers" << endl;
             cout << "7 - Terminal" << endl;
             cout << "8 - Comparateur de nombres" << endl;
-<<<<<<< HEAD
             cout << "0 - Quitter" << endl;
-=======
 	    cout << "9 - crédits" <<endl;
 	    cout << "0 - Quitter" << endl;
->>>>>>> 1bce445 (Initial commit - V1)
             cout << "==========================" << endl;
             cout << "Choix : ";
 
@@ -87,10 +78,8 @@ int main()
             else if (choix == "6") lecteur();
             else if (choix == "7") terminal();
             else if (choix == "8") comparateur();
-<<<<<<< HEAD
-=======
+
 	    else if (choix == "9") credit();
->>>>>>> 1bce445 (Initial commit - V1)
             else if (choix == "67")
                 cout << "67 six seven 67 six seven 67 six seven 67 six seven" << endl;
             else if (choix == "0")
@@ -121,12 +110,9 @@ int main()
             cout << "6 - File reader" << endl;
             cout << "7 - Terminal" << endl;
             cout << "8 - Number comparator" << endl;
-<<<<<<< HEAD
             cout << "0 - Exit" << endl;
-=======
             cout << "9 - Credits" << endl;
 	    cout << "0 - Exit" << endl;
->>>>>>> 1bce445 (Initial commit - V1)
             cout << "==========================" << endl;
             cout << "Choice: ";
 
@@ -141,10 +127,7 @@ int main()
             else if (choix == "6") readFile();
             else if (choix == "7") openTerminal();
             else if (choix == "8") compareNumbers();
-<<<<<<< HEAD
-=======
 	    else if (choix == "9") crediten();
->>>>>>> 1bce445 (Initial commit - V1)
             else if (choix == "67")
                 cout << "67 six seven 67 six seven 67 six seven 67 six seven" << endl;
             else if (choix == "0")
