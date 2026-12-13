@@ -133,3 +133,10 @@ void compareNumbers()
     else if (a == b) cout << a << "=" << b << endl;
     else cout << "error" << endl;
 }
+<<<<<<< HEAD
+=======
+void crediten()
+{
+	cout << "This program is writen whith the licence mit by pqdb221 for Nextip"<<endl;
+}
+>>>>>>> 1bce445 (Initial commit - V1)

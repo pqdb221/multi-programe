@@ -140,3 +140,9 @@ void comparateur()
     else if (a == b) cout << a << "=" << b << endl;
     else cout << "erreur" << endl;
 }
+<<<<<<< HEAD
+=======
+void credit(){
+	cout << "Ce code est publié sous le licence mit par pqdb221 pour Nextip" << endl;
+}
+>>>>>>> 1bce445 (Initial commit - V1)
